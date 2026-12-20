@@ -1,6 +1,6 @@
 # Seller Skills for Claude Code
 
-![license](https://img.shields.io/badge/license-MIT-blue) ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![test](https://github.com/sajacode/seller-skills/actions/workflows/test.yml/badge.svg)](https://github.com/sajacode/seller-skills/actions/workflows/test.yml) ![license](https://img.shields.io/badge/license-MIT-blue) ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 **Skills that make Claude work like an experienced e-commerce operator: it checks the real margin, the parcel size, the catalog card and the supplier feed *before* money is lost.**
 
