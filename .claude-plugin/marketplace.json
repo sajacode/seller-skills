@@ -1,0 +1,14 @@
+{
+  "name": "seller-skills",
+  "owner": {
+    "name": "SAJA Code",
+    "url": "https://github.com/sajacode"
+  },
+  "plugins": [
+    {
+      "name": "seller-skills",
+      "source": "./",
+      "description": "Skills for e-commerce sellers on any marketplace."
+    }
+  ]
+}

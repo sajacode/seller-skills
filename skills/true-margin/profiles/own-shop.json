@@ -1,0 +1,38 @@
+{
+  "_profile": "Own web shop",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Payment provider: a % plus a fixed amount per transaction. Card brands and foreign cards can cost more.",
+    "Ad cost per order (ads spend / orders) is a real cost: add it, or you are measuring gross margin, not profit."
+  ],
+  "tax": {
+    "mode": "vat",
+    "rate": null
+  },
+  "fees": [
+    {
+      "name": "payment %",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping"
+    },
+    {
+      "name": "payment fixed",
+      "type": "fixed",
+      "amount": null,
+      "per": "order"
+    }
+  ],
+  "costs": [
+    {
+      "name": "ads per order",
+      "amount": null
+    },
+    {
+      "name": "shipping label",
+      "amount": null,
+      "per": "parcel"
+    }
+  ]
+}

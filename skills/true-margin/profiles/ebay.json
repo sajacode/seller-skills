@@ -1,0 +1,34 @@
+{
+  "_profile": "eBay",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Final value fee is a % of the total amount of the sale (item + shipping; in some countries also sales tax) plus a fixed per-order fee. Rates and caps vary by category and country.",
+    "Promoted listings add a separate % ad fee on sales they generate."
+  ],
+  "tax": {
+    "mode": "none"
+  },
+  "fees": [
+    {
+      "name": "final value fee",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping",
+      "taxRate": null
+    },
+    {
+      "name": "per-order fee",
+      "type": "fixed",
+      "amount": null,
+      "per": "order"
+    },
+    {
+      "name": "promoted listing (if used)",
+      "type": "percent",
+      "rate": 0,
+      "base": "item+shipping"
+    }
+  ],
+  "costs": []
+}

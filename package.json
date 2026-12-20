@@ -1,0 +1,9 @@
+{
+  "name": "seller-skills",
+  "private": true,
+  "type": "module",
+  "description": "Claude Code skills for e-commerce sellers",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/" }
+}

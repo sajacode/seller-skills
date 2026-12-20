@@ -1,0 +1,6 @@
+[
+  { "id": "board-blue", "product": { "title": "Cutting board 40x30 cm blue", "gtin": "4006381333931" }, "card": { "title": "Cutting board 40x30 cm purple", "gtin": "4006381333931" } },
+  { "id": "glasses", "product": { "title": "Glass tumbler 250 ml", "gtin": "4006381333931" }, "card": { "title": "Glass tumbler 250 ml set of 6", "gtin": "4006381333931" } },
+  { "id": "blanket", "product": { "title": "Blanket navy 150x200 cm", "gtin": "4006381333931" }, "card": { "title": "Blanket blue 150x200 cm", "gtin": "4006381333931" } },
+  { "id": "no-gtin", "product": { "title": "Garden lantern 30 cm black" }, "card": { "title": "Garden lantern 30 cm black", "gtin": "4006381333931" } }
+]

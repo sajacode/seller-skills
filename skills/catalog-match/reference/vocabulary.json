@@ -1,0 +1,46 @@
+{
+  "_comment": "Words are compared after lower-casing and removing accents (e.g. 'zółty' -> 'zolty', 'Stück' -> 'stuck'). Add your own languages. Keep colour lists strict: a wrong synonym silently approves wrong cards.",
+  "quantityPatterns": [
+    "set of (\\d+)",
+    "pack of (\\d+)",
+    "(\\d+)\\s*-?\\s*(?:pcs|pc|pieces|piece|pack|pk|count|ct)\\b",
+    "(\\d+)\\s*(?:szt|sztuk|sztuki|el)\\b",
+    "(?:zestaw|komplet)\\s+(\\d+)",
+    "(\\d+)\\s*(?:stuck|stk)\\b",
+    "(\\d+)er[- ]?(?:set|pack)",
+    "lot de (\\d+)",
+    "(\\d+)\\s*(?:pz|pezzi|piezas|uds|unidades)\\b",
+    "(\\d+)\\s*x\\s+[a-z]"
+  ],
+  "colors": {
+    "black":  ["black", "czarny", "czarna", "czarne", "schwarz", "noir", "noire", "negro", "negra", "nero", "nera"],
+    "white":  ["white", "bialy", "biala", "biale", "weiss", "blanc", "blanche", "blanco", "blanca", "bianco", "bianca"],
+    "grey":   ["grey", "gray", "szary", "szara", "szare", "grau", "gris", "grigio", "grigia"],
+    "graphite": ["graphite", "grafit", "grafitowy", "grafitowa", "anthracite", "antracyt", "anthrazit", "antracite"],
+    "silver": ["silver", "srebrny", "srebrna", "silber", "argent", "plata", "argento"],
+    "gold":   ["gold", "zloty", "zlota", "zlote", "dorado", "oro"],
+    "red":    ["red", "czerwony", "czerwona", "czerwone", "rot", "rouge", "rojo", "roja", "rosso", "rossa"],
+    "pink":   ["pink", "rozowy", "rozowa", "rozowe", "rosa"],
+    "purple": ["purple", "violet", "fioletowy", "fioletowa", "fioletowe", "lila", "lilac", "liliowy", "morado", "viola"],
+    "blue":   ["blue", "niebieski", "niebieska", "niebieskie", "blau", "bleu", "azul", "blu"],
+    "navy":   ["navy", "granatowy", "granatowa", "granatowe", "dunkelblau", "marine"],
+    "turquoise": ["turquoise", "turkusowy", "turkusowa", "turkis", "turquesa", "turchese"],
+    "green":  ["green", "zielony", "zielona", "zielone", "grun", "vert", "verte", "verde"],
+    "yellow": ["yellow", "zolty", "zolta", "zolte", "gelb", "jaune", "amarillo", "giallo"],
+    "orange": ["orange", "pomaranczowy", "pomaranczowa", "naranja", "arancione"],
+    "brown":  ["brown", "brazowy", "brazowa", "brazowe", "braun", "marron", "marrone"],
+    "beige":  ["beige", "bezowy", "bezowa", "bezowe", "beis"],
+    "cream":  ["cream", "kremowy", "kremowa", "ecru", "creme", "crema"],
+    "transparent": ["transparent", "clear", "przezroczysty", "przezroczysta", "transparente", "trasparente"]
+  },
+  "colorFamilies": {
+    "grey": ["graphite", "silver"],
+    "graphite": ["grey"],
+    "silver": ["grey"],
+    "blue": ["navy"],
+    "navy": ["blue"],
+    "white": ["cream"],
+    "cream": ["white", "beige"],
+    "beige": ["cream"]
+  }
+}

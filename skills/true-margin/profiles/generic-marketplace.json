@@ -1,0 +1,29 @@
+{
+  "_profile": "Any marketplace",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Copy this file, fill every null from the current fee table, and reproduce one real order fee to the cent before trusting it."
+  ],
+  "tax": {
+    "mode": "vat",
+    "rate": null
+  },
+  "fees": [
+    {
+      "name": "commission",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping",
+      "taxRate": null
+    }
+  ],
+  "costs": [
+    {
+      "name": "shipping label",
+      "amount": null,
+      "per": "parcel",
+      "taxRate": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "seller-skills",
+  "version": "0.1.0",
+  "description": "Skills for e-commerce sellers: true margin, parcel fit, catalog matching, supplier feeds, quiet alerts, supplier orders, customer replies and business memory. Any marketplace, with tested zero-dependency scripts.",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "marketplace",
+    "dropshipping",
+    "amazon",
+    "ebay",
+    "allegro",
+    "shipping",
+    "pricing",
+    "skills"
+  ],
+  "author": {
+    "name": "SAJA Code",
+    "url": "https://github.com/sajacode"
+  },
+  "homepage": "https://github.com/sajacode/seller-skills",
+  "repository": "https://github.com/sajacode/seller-skills"
+}

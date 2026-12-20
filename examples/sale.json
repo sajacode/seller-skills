@@ -1,0 +1,16 @@
+{
+  "_comment": "Example only: rates are illustrative, not any marketplace's real fees.",
+  "currency": "EUR",
+  "price": 4900,
+  "shippingCharged": 499,
+  "tax": { "mode": "vat", "rate": 0.19 },
+  "purchase": { "net": 2100, "taxRate": 0.19 },
+  "fees": [
+    { "name": "commission", "type": "percent", "rate": 0.15, "base": "item+shipping", "taxRate": 0.19 }
+  ],
+  "costs": [
+    { "name": "shipping label", "amount": 590, "per": "parcel", "taxRate": 0.19 }
+  ],
+  "returns": { "rate": 0.04, "costPerReturn": 900 },
+  "target": { "marginOnPurchase": 0.15 }
+}

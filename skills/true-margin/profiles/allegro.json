@@ -1,0 +1,44 @@
+{
+  "_profile": "Allegro (PL, CZ, SK, HU)",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Commission is a % that depends on the category and is charged on the price including the delivery cost paid by the buyer.",
+    "Catch-all subcategories can carry a higher rate than the parent category: check the exact leaf category.",
+    "Welcome programmes with 0% commission have a cap: when it runs out, the normal rate applies at once.",
+    "Delivery programme (Smart!) fees are charged by price band and parcel: model them as fixedByPrice and labels per parcel.",
+    "Featured/emphasised offers can add a separate % on each sale. Preview fees before accepting a free trial."
+  ],
+  "tax": {
+    "mode": "vat",
+    "rate": 0.23
+  },
+  "fees": [
+    {
+      "name": "commission",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping",
+      "taxRate": 0.23
+    },
+    {
+      "name": "delivery programme fee",
+      "type": "fixedByPrice",
+      "bands": [
+        {
+          "upTo": null,
+          "amount": null
+        }
+      ],
+      "taxRate": 0.23
+    }
+  ],
+  "costs": [
+    {
+      "name": "shipping label",
+      "amount": null,
+      "per": "parcel",
+      "taxRate": 0.23
+    }
+  ]
+}

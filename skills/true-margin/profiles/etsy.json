@@ -1,0 +1,40 @@
+{
+  "_profile": "Etsy",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Listing fee is charged per listing (and per renewal after a sale): spread it over expected sales or add it per unit.",
+    "Transaction fee is a % of item price + shipping + gift wrap. Payment processing is a % plus a fixed amount and varies by country.",
+    "Offsite Ads, when they generate a sale, add another % fee."
+  ],
+  "tax": {
+    "mode": "none"
+  },
+  "fees": [
+    {
+      "name": "listing fee",
+      "type": "fixed",
+      "amount": null,
+      "per": "unit"
+    },
+    {
+      "name": "transaction fee",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping"
+    },
+    {
+      "name": "payment processing %",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping"
+    },
+    {
+      "name": "payment processing fixed",
+      "type": "fixed",
+      "amount": null,
+      "per": "order"
+    }
+  ],
+  "costs": []
+}

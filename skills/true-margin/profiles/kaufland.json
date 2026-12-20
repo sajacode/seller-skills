@@ -1,0 +1,29 @@
+{
+  "_profile": "Kaufland Global Marketplace",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Commission is a % per category, plus a monthly subscription. Check on the seller portal whether the % applies to the shipping charge too, and set base accordingly.",
+    "Spread the monthly subscription over expected monthly orders as a fixed per-order fee."
+  ],
+  "tax": {
+    "mode": "vat",
+    "rate": null
+  },
+  "fees": [
+    {
+      "name": "commission",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping",
+      "taxRate": null
+    },
+    {
+      "name": "subscription share",
+      "type": "fixed",
+      "amount": null,
+      "per": "order"
+    }
+  ],
+  "costs": []
+}

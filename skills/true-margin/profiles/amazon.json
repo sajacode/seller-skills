@@ -1,0 +1,32 @@
+{
+  "_profile": "Amazon (any marketplace)",
+  "_source": "FILL IN: URL of the current fee page",
+  "_checked": "FILL IN: date you checked",
+  "_notes": [
+    "Referral fee is a % of the total sales price, which includes shipping and gift wrap charges. Many categories have a per-item minimum referral fee.",
+    "Fulfilment (FBA) fees, storage and per-item closing fees in some categories are separate: add them as fixed fees.",
+    "Rates differ by marketplace (.com, .de, .co.uk, .pl...) and category. Verify on Seller Central."
+  ],
+  "tax": {
+    "mode": "vat",
+    "rate": null
+  },
+  "fees": [
+    {
+      "name": "referral fee",
+      "type": "percent",
+      "rate": null,
+      "base": "item+shipping",
+      "min": null,
+      "taxRate": null
+    },
+    {
+      "name": "fulfilment fee (FBA)",
+      "type": "fixed",
+      "amount": null,
+      "per": "unit",
+      "taxRate": null
+    }
+  ],
+  "costs": []
+}

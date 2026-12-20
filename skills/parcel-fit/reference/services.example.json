@@ -1,0 +1,43 @@
+{
+  "_comment": "EXAMPLE values only. Replace every service with the limits from your carrier or marketplace API / price list and fill in source and checkedAt. Prices are integers in minor units.",
+  "parcel": { "dims": [106, 60, 37], "weightKg": 18, "quantity": 1, "packing": "separate" },
+  "services": [
+    {
+      "name": "Parcel locker (example)",
+      "maxDims": [64, 41, 38],
+      "maxWeightKg": 25,
+      "price": 1199,
+      "source": "FILL IN",
+      "checkedAt": null
+    },
+    {
+      "name": "Domestic courier (example)",
+      "maxDims": [120, 60, 60],
+      "maxSumOfSides": 220,
+      "maxWeightKg": 31.5,
+      "divisor": 6000,
+      "priceTable": [{ "upToKg": 10, "price": 1599 }, { "upToKg": 20, "price": 1999 }, { "upToKg": 31.5, "price": 2799 }],
+      "source": "FILL IN",
+      "checkedAt": null
+    },
+    {
+      "name": "International courier (example)",
+      "maxDims": [120, 60, 60],
+      "maxWeightKg": 31.5,
+      "divisor": 5000,
+      "price": 3499,
+      "source": "FILL IN",
+      "checkedAt": null
+    },
+    {
+      "name": "Large-item courier (example)",
+      "maxLongestSide": 200,
+      "maxLengthPlusGirth": 360,
+      "maxWeightKg": 50,
+      "divisor": 6000,
+      "price": 5999,
+      "source": "FILL IN",
+      "checkedAt": null
+    }
+  ]
+}
